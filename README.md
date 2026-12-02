@@ -42,16 +42,10 @@ In practice, a small residual voltage is observed at the null position due to ca
 4. Always start each set of readings from the null position.
 
 ## CIRCUIT DIAGRAM
-
 <img width="891" height="1326" alt="image" src="https://github.com/user-attachments/assets/a6b4f3a4-aefb-4dd4-b8f5-eef7178c1fdf" />
-
-
 ### A. Positive displacement of core
-
 <img width="1532" height="910" alt="image" src="https://github.com/user-attachments/assets/21ca11a4-41f3-4b7a-8c62-0f7e48f685df" />
-
 ### B. Negative displacement of core
-
 <img width="1552" height="907" alt="image" src="https://github.com/user-attachments/assets/b2422b5f-5f48-4dd5-b0df-e13631c91653" />
 
 ## OBSERVATION TABLE
@@ -88,9 +82,7 @@ In practice, a small residual voltage is observed at the null position due to ca
 ## MODEL GRAPH
 
 ### Displacement vs output voltage (positive and negative directions)
-
 <img width="1287" height="1129" alt="image" src="https://github.com/user-attachments/assets/5d97f89b-dae9-486c-9661-9f0e3b7f12f5" />
-
 <img width="1600" height="1159" alt="image" src="https://github.com/user-attachments/assets/c10ea810-02f2-412b-a678-86edcae8a690" />
 
 ## RESULT
