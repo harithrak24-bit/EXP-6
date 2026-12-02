@@ -80,11 +80,8 @@ In practice, a small residual voltage is observed at the null position due to ca
 ΔVo – change in output voltage; Δx – corresponding change in core displacement.
 
 ## MODEL GRAPH
-
 ### Displacement vs output voltage (positive and negative directions)
 <img width="1287" height="1129" alt="image" src="https://github.com/user-attachments/assets/5d97f89b-dae9-486c-9661-9f0e3b7f12f5" />
 <img width="1600" height="1159" alt="image" src="https://github.com/user-attachments/assets/c10ea810-02f2-412b-a678-86edcae8a690" />
-
 ## RESULT
-
 Thus, the characteristics of the LVDT were obtained using the Virtual Lab. The output voltage varies linearly with the displacement of the core in both positive and negative directions over a limited range, with a small residual voltage at the null position.
